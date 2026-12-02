@@ -49,6 +49,9 @@ def main():
                     args.model_contexts_config_name: args.model_contexts_config_file,
                     args.esdl_services_config_name: args.esdl_services_config_file,
                     args.mapeditor_user_config_name: args.mapeditor_user_config_file,
+                    args.asset_draw_toolbar_config_name: (
+                        args.asset_draw_toolbar_config_file
+                    ),
                 }
                 for settings_name, settings_file in default_config_dict.items():
                     with open(settings_file, "r") as open_file:
@@ -65,7 +68,8 @@ def main():
         )
         print(
             f"Added users with config: '{args.model_contexts_config_file}', '{args.esdl_services_config_file}'"
-            f", '{args.mapeditor_user_config_file}'"
+            f", '{args.mapeditor_user_config_file}', "
+            f"'{args.asset_draw_toolbar_config_file}'"
         )
     elif args.mode == Mode.EDIT_USERS_SETTINGS:
         edit_usernames = None
