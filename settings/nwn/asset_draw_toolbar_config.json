@@ -2,33 +2,40 @@
   "STANDARD_ASSETS": {
     "standard": {
       "Producer": [
-        "GeothermalSource",
         "Import",
+        "WindTurbine",
+        "PVPark",
         "PVInstallation",
-        "WindTurbine"
+        "GeothermalSource"
       ],
       "Consumer": [
-        "ElectricityDemand",
         "Export",
-        "HeatingDemand"
-      ],
-      "Conversion": [
-        "CHP",
-        "GasHeater",
-        "HeatPump",
-        "PowerPlant",
-        "Electrolyzer"
+        "HeatingDemand",
+        "ElectricityDemand"
       ],
       "Storage": [
         "Battery",
         "GasStorage",
         "HeatStorage"
       ],
+      "Conversion": [
+        "GasHeater",
+        "CHP",
+        "PowerPlant",
+        "Electrolyzer"
+      ],
       "Transport": [
+        "Pipe",
+        "ElectricityCable",
         "Transformer"
       ]
     },
     "ESSIM": {
+      "Transport": [
+        "ElectricityNetwork",
+        "Transformer",
+        "Bus"
+      ],
       "Producer": [
         "GeothermalSource",
         "Import",
@@ -51,37 +58,116 @@
         "Battery",
         "GasStorage",
         "HeatStorage"
-      ],
-      "Transport": [
-        "Transformer",
-        "Bus"
       ]
     },
     "CHESS": {
-      "Producer": [
-        "GenericProducer",
-        "GeothermalSource",
-        "ResidualHeatSource"
-      ],
-      "Consumer": [
-        "GenericConsumer",
-        "HeatingDemand"
-      ],
-      "Storage": [
-        "HeatStorage"
-      ],
-      "Conversion": [
-        "GasHeater",
-        "HeatPump"
-      ],
-      "Transport": [
-        "Pipe",
-        "Pump",
-        "Valve",
-        "CheckValve",
-        "HeatExchange"
-      ]
+      "Transport": [],
+      "Producer": [],
+      "Consumer": [],
+      "Conversion": [],
+      "Storage": []
     }
   },
-  "EDR_ASSETS": []
+  "EDR_ASSETS": [
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/Electric boiler.edd",
+      "edr_asset_name": "Electric boiler",
+      "edr_asset_type": "ElectricBoiler"
+    },
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/Gas boiler.edd",
+      "edr_asset_name": "Gas boiler",
+      "edr_asset_type": "GasHeater"
+    },
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/Heat exchanger.edd",
+      "edr_asset_name": "Heat exchanger",
+      "edr_asset_type": "HeatExchange"
+    },
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/Substation (WOS).edd",
+      "edr_asset_name": "Substation (WOS)",
+      "edr_asset_type": "HeatingDemand"
+    },
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/HT-ATES.edd",
+      "edr_asset_name": "HT-ATES",
+      "edr_asset_type": "ATES"
+    },
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/Surface tank storage.edd",
+      "edr_asset_name": "Surface tank storage",
+      "edr_asset_type": "HeatStorage"
+    },
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/Residual heat source T>80.edd",
+      "edr_asset_name": "Residual heat source T80",
+      "edr_asset_type": "ResidualHeatSource"
+    },
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/Residual heat source T~25.edd",
+      "edr_asset_name": "Residual heat source T~25",
+      "edr_asset_type": "ResidualHeatSource"
+    },
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/Residual heat source T~45.edd",
+      "edr_asset_name": "Residual heat source T~45",
+      "edr_asset_type": "ResidualHeatSource"
+    },
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/Geothermal source T40-D1000.edd",
+      "edr_asset_name": "Geothermal source T40-D1000",
+      "edr_asset_type": "GeothermalSource"
+    },
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/Geothermal source T60-D2000.edd",
+      "edr_asset_name": "Geothermal source T60-D2000",
+      "edr_asset_type": "GeothermalSource"
+    },
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/Geothermal source T80-D3000.edd",
+      "edr_asset_name": "Geothermal source T80-D3000",
+      "edr_asset_type": "GeothermalSource"
+    },
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/Heat producer.edd",
+      "edr_asset_name": "Heat producer",
+      "edr_asset_type": "HeatProducer"
+    },
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/W-W heatpump T50-dT10.edd",
+      "edr_asset_name": "W-W heatpump T50-dT10",
+      "edr_asset_type": "HeatPump"
+    },
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/W-W heatpump T70-dT30.edd",
+      "edr_asset_name": "W-W heatpump T70-dT30",
+      "edr_asset_type": "HeatPump"
+    },
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/W-W heatpump T70-dT10.edd",
+      "edr_asset_name": "W-W heatpump T70-dT10",
+      "edr_asset_type": "HeatPump"
+    },
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/W-W heatpump T90-dT10.edd",
+      "edr_asset_name": "W-W heatpump T90-dT10",
+      "edr_asset_type": "HeatPump"
+    },
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/W-W heatpump T90-dT30.edd",
+      "edr_asset_name": "W-W heatpump T90-dT30",
+      "edr_asset_type": "HeatPump"
+    },
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/A-W heatpump T50.edd",
+      "edr_asset_name": "A-W heatpump T50",
+      "edr_asset_type": "HeatPump"
+    },
+    {
+      "edr_asset_id": "/edr/Public/Assets/District heating and cooling networks/A-W heatpump T70.edd",
+      "edr_asset_name": "A-W heatpump T70",
+      "edr_asset_type": "HeatPump"
+    }
+  ]
 }
