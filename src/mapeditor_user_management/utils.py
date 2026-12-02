@@ -103,6 +103,16 @@ def setup_arg_parser() -> argparse.Namespace:
         "--mapeditor-user-config-file",
         default=os.environ.get("MAPEDITOR_USER_CONFIG_DEFAULT_FILE"),
     )
+    parser_add.add_argument(
+        "-adtcn",
+        "--asset-draw-toolbar-config-name",
+        default=os.environ.get("ASSET_DRAW_TOOLBAR_CONFIG_NAME"),
+    )
+    parser_add.add_argument(
+        "-adtcf",
+        "--asset-draw-toolbar-config-file",
+        default=os.environ.get("ASSET_DRAW_TOOLBAR_CONFIG_DEFAULT_FILE"),
+    )
 
     parser_update_users_settings = subparsers.add_parser("edit-users-settings")
     parser_update_users_settings.add_argument(
