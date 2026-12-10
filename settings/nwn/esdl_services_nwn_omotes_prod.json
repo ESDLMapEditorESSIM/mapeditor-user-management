@@ -715,5 +715,34 @@
         "content_type": "application/x-sqlite3"
       }
     ]
-  }
+  },
+  {
+    "id": "aedeae1f-e546-4696-aca0-b65a729db014",
+    "name": "NWN constraints conversion",
+    "explanation": "This is a service to converts the ESDL to the new MESIDO constraints format",
+    "type": "json",
+    "http_method": "post",
+    "url": "http://constraint-conversion:8304/api/convert",
+    "headers": {
+        "Content-Type": "application/json"
+    },
+    "query_parameters": [],
+    "body": "",
+    "body_config": {
+        "type": "json",
+        "parameters": [
+            {
+                "type": "esdl",
+                "encoding": "base64_encoded",
+                "parameter": "energysystem"
+            }
+        ]
+    },
+    "result": [
+        {
+            "code": 200,
+            "action": "esdl"
+        }
+    ]
+}
 ]
