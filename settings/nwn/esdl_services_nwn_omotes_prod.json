@@ -392,7 +392,7 @@
       {
         "id": "choose_geothermal_source",
         "name": "Select one of the aquifers below",
-        "description": "Properties from regional nation-wide maps: <a href=\"https://www.thermogis.nl/en\" target=\"_blank\">ThermoGIS</a> v2.5, August 2025.<br>A local study will give more reliable results.",
+        "description": "Properties from regional nation-wide maps: <a href=\"https://www.thermogis.nl/en\" target=\"_blank\">ThermoGIS</a> v3.2, November 2026.<br>A local study will give more reliable results.",
         "type": "table",
         "config": {
           "columns": [
@@ -724,25 +724,25 @@
     "http_method": "post",
     "url": "http://constraint-conversion:8304/api/convert",
     "headers": {
-        "Content-Type": "application/json"
+      "Content-Type": "application/json"
     },
     "query_parameters": [],
     "body": "",
     "body_config": {
-        "type": "json",
-        "parameters": [
-            {
-                "type": "esdl",
-                "encoding": "base64_encoded",
-                "parameter": "energysystem"
-            }
-        ]
+      "type": "json",
+      "parameters": [
+        {
+          "type": "esdl",
+          "encoding": "base64_encoded",
+          "parameter": "energysystem"
+        }
+      ]
     },
     "result": [
-        {
-            "code": 200,
-            "action": "esdl"
-        }
+      {
+        "code": 200,
+        "action": "esdl"
+      }
     ]
-}
+  }
 ]
